@@ -7,10 +7,13 @@
     <title>Kidus Yosief | About and Contact</title>
     <link rel="stylesheet" href="style.css">
 
+    
+    <script src="script.js" defer></script>
+
 </head>
 <body>
 
-     <header id="hero">
+    <header id="hero">
 
         <h2>About Me</h2>
         <p>My story, goals, and interests</p>
@@ -27,16 +30,31 @@
     <main>
         <section>
             <h2>My Story</h2>
+
             <p>
                 My name is Kidus Yosief. I am a student who enjoys
                 learning, helping others, and developing new skills.
                 I am interested in information technology and barbering.
             </p>
+
             <p>
                 I want to continue growing, overcome challenges,
                 and use my skills to make a positive difference
                 in the lives of others.
             </p>
+
+            
+            <button id="showmore" type="button">Learn More About Me</button>
+
+            
+            <div id="more" hidden>
+                <p>
+                    My goal is to build a career in IT while also
+                    becoming a successful mobile barber. I enjoy
+                    learning new things and finding ways to help
+                    my community.
+                </p>
+            </div>
         </section>
 
         <section>
@@ -67,22 +85,44 @@
             </article>
         </section>
 
-
         <section>
             <h2>Contact Me</h2>
+
             <p>
                 Thank you for visiting my website!
                 I welcome opportunities to learn, connect,
                 and work with others.
             </p>
+
             <p>Email: kidusyosief@gmail.com</p>
-            <label for "email">Email address</label>
-            <input type="email" name="email" placeholder="Enter your email address">
+
+            
+            <form id="contact-form" novalidate>
+
+                <label for="email">Email address:</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email address"
+                    required
+                    aria-describedby="email-error"
+                >
+
+                
+                <p id="email-error" role="alert"></p>
+
+                <button type="submit">Submit</button>
+
+                <p id="success-message" role="status"></p>
+
+            </form>
         </section>
     </main>
 
     <footer>
-        <p> 2026 Kidus Yosief. All rights reserved.</p>
+        <p>2026 Kidus Yosief. All rights reserved.</p>
     </footer>
 
 </body>
